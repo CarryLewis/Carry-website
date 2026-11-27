@@ -195,7 +195,7 @@ export function PortraitHome({ locale = "zh" }: { locale?: Locale } = {}) {
                 <p className={styles.workName}>
                   {project.slug === "ecg-simulator"
                     ? "ECG Simulator"
-                    : project.slug === "personal-knowledge-bridge" ? "Personal Knowledge Bridge" : "Labwise"}
+                    : project.slug === "clinical-case-workspace" ? "Clinical Case Workspace" : project.slug === "personal-knowledge-bridge" ? "Personal Knowledge Bridge" : "Labwise"}
                 </p>
                 <h3>{work.title}</h3>
                 <p>{work.description}</p>

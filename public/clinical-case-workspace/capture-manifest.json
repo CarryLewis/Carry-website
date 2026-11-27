@@ -1,0 +1,50 @@
+{
+  "appVersion": "0.6.1",
+  "capturedAt": "2026-11-27T07:11:46.779Z",
+  "sourceCommit": "1e9432c3bd6644243be09080ed1820dd8e67b60d",
+  "source": "Fresh temporary workspace; three repository synthetic cases; no imported material, model credentials or Notion account.",
+  "captures": [
+    {
+      "id": "cases",
+      "title": "合成病例库",
+      "route": "/cases",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "id": "highlights",
+      "title": "逐处荧光标记与原件",
+      "route": "/cases/001",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "id": "summary",
+      "title": "独立病例总结",
+      "route": "/cases/001",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "id": "editor",
+      "title": "学习文稿与知识对照",
+      "route": "/cases/001",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "id": "models",
+      "title": "单密钥模型连接",
+      "route": "/settings#ai",
+      "width": 1600,
+      "height": 1000
+    },
+    {
+      "id": "notion",
+      "title": "Notion 自选数据库入口",
+      "route": "/settings#notion",
+      "width": 1600,
+      "height": 1000
+    }
+  ]
+}

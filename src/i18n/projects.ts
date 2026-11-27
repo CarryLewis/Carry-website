@@ -2,13 +2,14 @@ import type { Project } from "@/domain/entities";
 import type { Locale } from "@/i18n";
 const chinese: Record<string, Partial<Project>> = {
   "clinical-case-workspace": {
-    title: "临床病例工作台 · Clinical Case Workspace",
-    summary: "把原始文档、彩色批注、人工核对和学习问题连接起来。本地原型使用合成材料；公开简介展示当前功能、证据工作流与知识关联设计。",
-    problem: "纸上划出的重点，怎样成为可回看原文、保留审核历史与不确定性的临床学习记录？",
-    architecture: "原始文档 → 批注 → 独立的人工事实审核 → 教学解释 → 确认知识关联 → 学习归档。当前使用合成数据和固定 Demo 服务。",
-    designPhilosophy: "保留原件，分开审核批注与事实；区分观察、个人理解和模型假设。修改来源后，下游分析与关联重新待审。",
-    implementation: "本地原型包含 4 个主要页面、3 份合成病例、4 页文档、14 条手工批注和 7 项待审核事实。2026-11-17 的 13 项自动化验收通过。公开 HTML 包含项目介绍、流程、合成锚点交互、知识关联架构与路线图；不运行完整应用，不上传文件，也不连接真实 OCR、模型或 Notion。",
-    workflow: ["阅读原始文档", "核对批注文字与来源坐标", "单独确认病例事实", "查看明确标注的教学 Demo", "确认本地知识关联", "归档经审核的学习草稿"],
+    title: "临床笔记平台 · 0.6.1",
+    summary: "在同一个本机工作台中阅读 PDF 原件、核对五色荧光重点、按需使用 AI 解读并整理学习文稿。附当前 0.6.1 的实际界面与合成教学样例导览。",
+    problem: "怎样把临床学习笔记整理成可回看原文、保留人工核对与不确定性的学习记录？",
+    architecture: "授权教学 PDF → 本地 OCR 与来源定位 → 荧光和事实审核 → 按需模型分析 → 学习文稿 → 确认写入 Notion 或导出 Obsidian 资料夹。",
+    implementation: "源码与本机桌面版为 0.6.1，2026-11-23 集成。新增逐处荧光卡与独立病例总结，集成学习文稿、Notion 自选数据库和页面、OpenAI／DeepSeek／Google Gemini 简洁连接。公开 Demo 截图于 2026-11-27 在独立合成工作区生成。真实手写质量、真实模型概括、正式 Notion 账号读写与实体换机仍待验收；历史 GitHub 安装附件仍为 0.4.0。",
+    demoUrl: "/clinical-case-workspace/demo/",
+    resourceLinks: [{ label: "GitHub UI Demo 源码（需仓库权限）", href: "https://github.com/CarryLewis/clinical-case-workspace/tree/codex/ui-showcase-20261127/public-demo" }],
+    workflow: ["导入获授权且无患者信息的教学 PDF", "运行本机 OCR 并对照原件校订", "分别核对荧光重点与病例事实", "按需调用模型并审阅分析候选", "编辑和保存学习文稿版本", "确认写入 Notion 或导出 Obsidian 资料夹"],
   },
 
   "ecg-simulator": {
@@ -105,7 +106,7 @@ export function localizedProject(project: Project, locale: Locale): Project {
     return {
       ...project,
       ...chinese[project.slug],
-      screenshots: project.screenshots?.map((s, i) => ({
+      screenshots: project.slug === "lab-report-assistant" ? project.screenshots?.map((s, i) => ({
         ...s,
         alt:
           i === 0
@@ -115,7 +116,7 @@ export function localizedProject(project: Project, locale: Locale): Project {
           i === 0
             ? "2026 年 10 月 24 日的虚构报告历史验证截图。"
             : "2026 年 10 月 25 日的历史视觉审核实验，非当前全部功能的验收证明。",
-      })),
+      })) : project.screenshots,
     };
   if (project.slug !== "lab-report-assistant")
     return {

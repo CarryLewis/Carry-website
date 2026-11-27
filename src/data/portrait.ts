@@ -67,8 +67,18 @@ export const featuredWork = [
     primaryLabel: "体验源 2.0",
   },
   {
-    slug: "lab-report-assistant",
+    slug: "clinical-case-workspace",
     number: "02",
+    label: "MEDICAL LEARNING",
+    title: "把临床笔记，整理成有来源的学习记录。",
+    description: "从 PDF 原件与五色荧光重点出发，核对文字、整理理解，再保存学习文稿。当前 0.6.1 的界面可以在网站直接查看。",
+    availability: "本机平台 0.6.1 · 六个实际界面导览",
+    note: "公开展示仅使用虚构教学材料。",
+    primaryLabel: "查看临床笔记平台",
+  },
+  {
+    slug: "lab-report-assistant",
+    number: "03",
     label: "AI & HUMAN JUDGMENT",
     title: "让 AI 辅助理解，把判断留给教师。",
     description:
@@ -79,7 +89,7 @@ export const featuredWork = [
   },
   {
     slug: "personal-knowledge-bridge",
-    number: "03",
+    number: "04",
     label: "NOTES & CONNECTIONS",
     title: "让新的阅读，回应过去的问题。",
     description: "Notion 留下自己的想法，印象笔记保留阅读材料，Obsidian 帮助沿着联系回看。跟随一条想法，了解记录、关联与再理解的过程。",

@@ -45,7 +45,7 @@ export default async function ProjectContent({
   }
 
   if (project.slug === "clinical-case-workspace") {
-    return <ClinicalCaseProject />;
+    return <ClinicalCaseProject locale={locale} />;
   }
 
   return (

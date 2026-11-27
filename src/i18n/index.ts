@@ -13,7 +13,7 @@ export function localizedHref(href: string, locale: Locale): string {
   const path = withoutLocale(href);
   // Independently hosted embeds, downloadable files and images keep their own URLs.
   if (
-    /^\/(?:ecg-simulator|html-design-lab|research-brief|images|notion|_next)(?:\/|$)/.test(
+    /^\/(?:clinical-case-workspace|ecg-simulator|html-design-lab|research-brief|images|notion|_next)(?:\/|$)/.test(
       path,
     ) ||
     /\.[a-z0-9]+(?:[?#]|$)/i.test(path)
