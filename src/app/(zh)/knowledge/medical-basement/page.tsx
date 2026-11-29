@@ -7,11 +7,11 @@ import Link from "@/components/ui/LocalizedLink";
  * frame-ancestors/X-Frame-Options so browsers refuse to embed it.
  * Get the official snippet via Share → Publish → Embed this page.
  */
-export const MEDICAL_BASEMENT_NOTION_URL =
+const MEDICAL_BASEMENT_NOTION_URL =
   "https://serious-fireplace-18e.notion.site/medical-basement-574ee033c41d83bd828f8118c9820b27";
 
 /** From Notion: Share → Publish → Embed this page → Copy code */
-export const MEDICAL_BASEMENT_EMBED_URL =
+const MEDICAL_BASEMENT_EMBED_URL =
   "https://serious-fireplace-18e.notion.site/ebd/574ee033c41d83bd828f8118c9820b27";
 
 export const metadata: Metadata = {
@@ -63,3 +63,4 @@ export default function MedicalBasementPage() {
     </section>
   );
 }
+

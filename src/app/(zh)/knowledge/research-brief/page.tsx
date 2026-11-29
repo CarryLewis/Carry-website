@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "@/components/ui/LocalizedLink";
 
-export const RESEARCH_BRIEF_HOME_URL = "/research-brief/";
-export const RESEARCH_BRIEF_REPO_URL =
+const RESEARCH_BRIEF_HOME_URL = "/research-brief/";
+const RESEARCH_BRIEF_REPO_URL =
   "https://github.com/CarryLewis/research_brief";
 
 export const metadata: Metadata = {
@@ -53,3 +53,4 @@ export default function ResearchBriefPage() {
     </section>
   );
 }
+

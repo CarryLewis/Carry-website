@@ -28,7 +28,6 @@
   ],
   "designPhilosophy": "Keep the source visible. Review facts separately from annotations. Distinguish observations, interpretations and hypotheses; invalidate dependent work when the source changes.",
   "implementation": "Current source and local desktop: v0.6.1, integrated 23 November 2026. Includes individual highlight cards, a separate case-summary page, versioned drafts, selectable Notion databases and pages, and simple OpenAI, DeepSeek and Google Gemini connections. Public UI tour captured 27 November from fresh synthetic fixtures. Real handwriting quality, real model summaries, production Notion account integration and physical device migration remain to be validated. Historical GitHub installer assets remain v0.4.0.",
-  "demoUrl": "/clinical-case-workspace/demo/index.en.html",
   "workflow": [
     "Import an authorized teaching PDF without patient information",
     "Run local OCR and verify text against the original",
@@ -55,3 +54,4 @@
     }
   ]
 }
+

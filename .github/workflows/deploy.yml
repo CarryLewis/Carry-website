@@ -191,6 +191,9 @@ jobs:
           NOTION_SYNC_ENABLED: ${{ vars.NOTION_SYNC_ENABLED || 'false' }}
         run: npm run build:site
 
+      - name: Verify clinical project languages and entry points
+        run: node scripts/check-clinical-case-showcase.mjs --export
+
       - name: Verify Notion static export
         run: node scripts/verify-notion-export.mjs
 

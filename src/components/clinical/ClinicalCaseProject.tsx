@@ -13,7 +13,6 @@ export default function ClinicalCaseProject({ locale = "zh" }: { locale?: Locale
   if (!main || !dialog || !originalCss) throw new Error("Clinical project dossier structure is missing");
   const markup = `<div class="shell">${main.replace(/<footer>[\s\S]*?<\/footer>/, "")}</div>${dialog}`
     .replace(/\b(src|data-image)="assets\//g, '$1="/clinical-case-workspace/assets/')
-    .replace(/href="demo\//g, 'href="/clinical-case-workspace/demo/')
     .replace(/href="index\.en\.html"/g, 'href="/en/projects/prototype/clinical-case-workspace/"')
     .replace(/href="index\.html"/g, 'href="/projects/prototype/clinical-case-workspace/"');
   if (/<script\b|\bon\w+\s*=/i.test(markup)) throw new Error("Executable markup is not allowed in the project body");
@@ -30,3 +29,4 @@ export default function ClinicalCaseProject({ locale = "zh" }: { locale?: Locale
   const css = styles.toString() + "\n.clinical-case-article{display:block;width:100%;min-width:0}.clinical-case-article ul{list-style:disc}.clinical-case-article .hero{padding-top:40px}";
   return <ClinicalCaseArticle markup={markup} css={css} locale={locale} />;
 }
+

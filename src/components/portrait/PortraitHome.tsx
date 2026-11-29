@@ -212,7 +212,7 @@ export function PortraitHome({ locale = "zh" }: { locale?: Locale } = {}) {
                       {work.primaryLabel} <span aria-hidden>↗</span>
                     </Link>
                   )}
-                  {project.demoUrl ? (
+                  {project.slug === "clinical-case-workspace" ? null : project.demoUrl ? (
                     <Link className={styles.textLink} href={recordUrl}>
                       {t("项目记录")}
                       <span aria-hidden>↗</span>
@@ -317,3 +317,4 @@ export function PortraitHome({ locale = "zh" }: { locale?: Locale } = {}) {
     </div>
   );
 }
+
