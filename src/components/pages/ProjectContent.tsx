@@ -1,3 +1,4 @@
+import LabwiseProject from "@/components/labwise/LabwiseProject";
 import ClinicalCaseProject from "@/components/clinical/ClinicalCaseProject";
 import { localizedHref, htmlLanguage, pageMetadata, type Locale } from "@/i18n";
 import { localizedProject } from "@/i18n/projects";
@@ -42,6 +43,10 @@ export default async function ProjectContent({
 
   if (!project || project.status !== status) {
     notFound();
+  }
+
+  if (project.slug === "lab-report-assistant") {
+    return <LabwiseProject locale={locale} />;
   }
 
   if (project.slug === "clinical-case-workspace") {
@@ -290,3 +295,4 @@ export default async function ProjectContent({
     </article>
   );
 }
+

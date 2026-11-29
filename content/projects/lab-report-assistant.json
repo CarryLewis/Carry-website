@@ -50,6 +50,10 @@
     {
       "label": "Word-first workflow / 评阅流程",
       "href": "https://github.com/CarryLewis/lab-report-assistant/blob/main/docs/19_WORD_FIRST_REVIEW_WORKFLOW.md"
+    },
+    {
+      "label": "产品介绍与界面导览 / Product workflow & UI tour",
+      "href": "/labwise/"
     }
   ],
   "screenshots": [
@@ -69,5 +73,6 @@
     }
   ],
   "createdAt": "2026-10-23",
-  "updatedAt": "2026-10-26"
+  "updatedAt": "2026-11-29",
+  "showcaseUrl": "/projects/prototype/lab-report-assistant/"
 }

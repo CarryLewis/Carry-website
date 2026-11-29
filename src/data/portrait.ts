@@ -82,10 +82,10 @@ export const featuredWork = [
     label: "AI & HUMAN JUDGMENT",
     title: "让 AI 辅助理解，把判断留给教师。",
     description:
-      "Labwise 将实验报告原文、评分标准和 AI 建议放在同一个评阅空间，帮助教师核对证据，形成可审核的反馈。",
-    availability: "教师试点原型 · 需本地运行",
-    note: "截图来自虚构测试报告；不代表生产就绪。",
-    primaryLabel: "了解 Labwise",
+      "从设定作业与评分标准，到导入 Word、核对原文建议，再确认并导出反馈。跟随五步评阅流程，查看工作台如何支持教师判断。",
+    availability: "五步工作流与界面导览 · 本地教师试点",
+    note: "界面导览使用虚构材料的历史测试截图。",
+    primaryLabel: "查看 Labwise 工作流",
   },
   {
     slug: "personal-knowledge-bridge",
@@ -117,3 +117,4 @@ export function getPortraitCopy(locale: Locale) {
     openingNote,
   });
 }
+

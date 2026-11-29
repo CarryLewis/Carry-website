@@ -1,0 +1,43 @@
+{
+  "kind": "historical-interface-tour",
+  "prepared_at": "2026-11-29",
+  "note": "Existing software-test captures, not fresh captures or acceptance evidence for the current release. No real student submissions.",
+  "screens": [
+    {
+      "id": "review",
+      "asset": "/images/projects/labwise/review-workspace.jpg",
+      "source": "/images/projects/labwise/review-workspace.jpg",
+      "source_version": "historical prototype / 历史原型",
+      "source_sha256": null,
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "rubric",
+      "asset": "assets/rubric.webp",
+      "source": "output/quality-evaluation/rubric-preview-ui.png",
+      "source_version": "1.3.0",
+      "source_sha256": "805b29b5fc4636c929083c7155db60fd03253ddb2aba8c9321f5046057ec4624",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "queue",
+      "asset": "assets/queue.webp",
+      "source": "output/release-copy-cleanup.png",
+      "source_version": "1.2.1",
+      "source_sha256": "6378dd2f9a0f50a902ef26311028fd9070ff0dec052b0084e2c0cc5c4770a577",
+      "width": 1280,
+      "height": 720
+    },
+    {
+      "id": "export",
+      "asset": "assets/export.webp",
+      "source": "output/pdf/pdf-export-preview.png",
+      "source_version": "historical export test / 历史导出测试",
+      "source_sha256": "493e946bc5e845f3bce99c7119eb5c438dd9a6462915040710bd94dd9bad3d66",
+      "width": 744,
+      "height": 699
+    }
+  ]
+}
