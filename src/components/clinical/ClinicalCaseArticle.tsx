@@ -18,6 +18,7 @@ export default function ClinicalCaseArticle({ markup, css, locale }: { markup: s
     const dialog = root.querySelector<HTMLDialogElement>("dialog")!;
     const show = (button: HTMLButtonElement, hash = true) => {
       buttons.forEach(b => { b.setAttribute("aria-selected", String(b === button)); b.tabIndex = b === button ? 0 : -1; });
+      root.querySelector("#screen-panel")?.setAttribute("aria-labelledby", button.id);
       image.src = button.dataset.image!;
       image.alt = button.dataset.alt!;
       title.textContent = button.dataset.title!;

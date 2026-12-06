@@ -190,5 +190,8 @@
   "从设定作业与评分标准，到导入 Word、核对原文建议，再确认并导出反馈。跟随五步评阅流程，查看工作台如何支持教师判断。": "From assignment and rubric to Word import, source checks and confirmed feedback. Follow the five-step workflow to see how the workspace supports instructor judgment.",
   "五步工作流与界面导览 · 本地教师试点": "Five-step workflow & interface tour · Local instructor pilot",
   "界面导览使用虚构材料的历史测试截图。": "The tour uses historical test captures with fictional material.",
-  "查看 Labwise 工作流": "Explore the Labwise workflow"
+  "查看 Labwise 工作流": "Explore the Labwise workflow",
+  "阅读原文，在段落旁记录想法，按需分析，再整理成带引用的学习文稿。查看 0.6.2 开发界面的设计与学习流程。": "Read the source, attach personal notes, request analysis and develop a cited learning draft. Explore the design and study workflow of the 0.6.2 development interface.",
+  "开发源码 0.6.2 · 阅读、推理与文稿": "Development source 0.6.2 · Read, Reasoning and Report",
+  "公开展示仅用合成材料；AI 分析为交互测试模拟。": "Synthetic materials only; AI analysis is simulated for interaction tests."
 }

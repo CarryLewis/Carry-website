@@ -2,10 +2,10 @@
   "$schema": "../schemas/project.schema.json",
   "id": "proj-clinical-case-workspace",
   "slug": "clinical-case-workspace",
-  "title": "Clinical Case Workspace · v0.6.1",
-  "summary": "A local medical learning workspace for PDF originals, five-color highlights, human review, optional AI interpretation and versioned learning drafts. Explore the current v0.6.1 interface with synthetic teaching examples.",
-  "problem": "How can a highlighted passage become a clinical learning record while preserving its source, review history and uncertainty?",
-  "architecture": "Authorized teaching PDF → local OCR and source anchors → highlight and fact review → optional model analysis → learning draft → confirmed Notion write or Obsidian folder export.",
+  "title": "Clinical Case Workspace · v0.6.2",
+  "summary": "A local medical-learning prototype that keeps sources, personal notes, analysis candidates and learning drafts connected. Explore the redesigned Read, Reasoning and Report workspace with synthetic teaching examples.",
+  "problem": "How can a learner turn source reading and changing personal judgments into a traceable learning draft without confusing AI candidates with reviewed facts?",
+  "architecture": "Local material admission → original and recognized text → source-attached personal notes → requested analysis candidates → reasoning and a cited draft → selected learning outputs.",
   "status": "prototype",
   "technology": [
     "Next.js",
@@ -26,32 +26,35 @@
     "concept-human-systems",
     "concept-technology"
   ],
-  "designPhilosophy": "Keep the source visible. Review facts separately from annotations. Distinguish observations, interpretations and hypotheses; invalidate dependent work when the source changes.",
-  "implementation": "Current source and local desktop: v0.6.1, integrated 23 November 2026. Includes individual highlight cards, a separate case-summary page, versioned drafts, selectable Notion databases and pages, and simple OpenAI, DeepSeek and Google Gemini connections. Public UI tour captured 27 November from fresh synthetic fixtures. Real handwriting quality, real model summaries, production Notion account integration and physical device migration remain to be validated. Historical GitHub installer assets remain v0.4.0.",
+  "designPhilosophy": "Keep source evidence, personal thinking and AI candidates distinct. Let analysis follow an explicit request, preserve revision history and invalidate dependent work when its source changes.",
+  "implementation": "The 5 Dec 2026 committed 0.6.2 source adds the document-centered workspace, independent notes, real revisions and citation insertion. A separate 6 Dec local increment adds case-report PDF/HTML exports; end-to-end browser download and desktop packaging remain pending. Local privacy checks fail closed, but the full bilingual Presidio runtime and real NER/OCR acceptance are incomplete. The earlier 0.6.2 desktop installation predates these latest source changes.",
   "workflow": [
-    "Import an authorized teaching PDF without patient information",
-    "Run local OCR and verify text against the original",
-    "Review highlights and facts separately",
-    "Request optional AI interpretations and review candidates",
-    "Write and version your learning draft",
-    "Confirm a Notion write or export an Obsidian folder"
+    "Prepare authorized, de-identified teaching material and pass local admission checks",
+    "Read the original and verify recognized text",
+    "Write independent source notes and retain real revisions",
+    "Request and review focused analysis candidates",
+    "Develop case reasoning and a learning draft with citations",
+    "Save and select a learning-output path"
   ],
   "createdAt": "2026-11-17",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-06",
   "resourceLinks": [
     {
-      "label": "Current UI demo source (repository access required)",
-      "href": "https://github.com/CarryLewis/clinical-case-workspace/tree/codex/ui-showcase-20261127/public-demo"
+      "label": "Current interface",
+      "href": "/en/projects/prototype/clinical-case-workspace/#interface"
+    },
+    {
+      "label": "Architecture and knowledge",
+      "href": "/en/projects/prototype/clinical-case-workspace/#architecture"
     }
   ],
   "screenshots": [
     {
-      "src": "/clinical-case-workspace/assets/highlights.webp",
-      "alt": "Clinical Case Workspace v0.6.1 showing a synthetic teaching case and source-linked highlight cards.",
-      "caption": "Actual v0.6.1 UI, captured 27 November 2026 using synthetic teaching fixtures.",
-      "width": 1600,
-      "height": 1000
+      "src": "/clinical-case-workspace/assets/stitch-reading.png",
+      "alt": "Clinical Case Workspace 0.6.2 source-reading view with synthetic teaching fixtures.",
+      "caption": "Actual development-source interface captured 5 Dec 2026. Synthetic materials only; analysis shown elsewhere is simulated.",
+      "width": 1440,
+      "height": 900
     }
   ]
 }
-

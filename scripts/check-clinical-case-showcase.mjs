@@ -19,10 +19,13 @@ for (const locale of ["zh", "en"]) {
   assert.equal((html.match(/<h1\b/g) || []).length, 1);
   assert.equal((html.match(/<button\b[^>]*role="tab"/g) || []).length, 6);
   for (const heading of english
-    ? ["From source reading to a learning result", "A complete study session", "What changed in 0.6.1"]
-    : ["从原件阅读，到学习成果", "一次完整的学习过程", "0.6.1 这一版的变化"]) {
+    ? ["Why reorganize the workspace?", "Architecture and knowledge connections", "Completing a study session", "Development status and validation limits"]
+    : ["为什么重新组织这个工作台", "架构与知识关联", "一次学习怎样完成", "开发进度与验证边界"]) {
     assert(html.includes(heading), locale + ": missing complete overview section " + heading);
   }
+  assert(html.includes(english ? "simulated for interaction tests" : "交互测试模拟"), "Simulated analysis must remain explicit");
+  assert(html.includes("0.6.2"));
+  assert(!html.includes("0.6.1"), "Old interface version presented as current");
   assert(!/href="(?:\.\.\/)?demo\//.test(html), "No short demo entry in the complete overview");
   assert(!/\/Users\/|file:\/\/|collection:\/\/|https:\/\/app\.notion\.com|github_pat_|ghp_[A-Za-z0-9]{20,}/.test(html), "Private identifier or local path");
   assert(!/\b[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}\b/.test(html), "Private entity ID");
@@ -52,7 +55,7 @@ for (const locale of ["zh", "en"]) {
     assert(page.includes('lang="' + (english ? "en" : "zh-CN") + '"'));
     assert.equal((page.match(/<h1\b/g) || []).length, 1);
     assert.equal((page.match(/role="tab"/g) || []).length, 6);
-    assert(page.includes(english ? "From source reading to a learning result" : "从原件阅读，到学习成果"));
+    assert(page.includes(english ? "Why reorganize the workspace?" : "为什么重新组织这个工作台"));
     assert(!/href="[^"]*\/demo\//.test(page), "Exported page links to short demo");
     const counterpart = (english ? "" : "/en") + projectPath;
     assert(page.includes('href="' + counterpart + '"'), "Language switch must stay on the project overview");

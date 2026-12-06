@@ -2,13 +2,30 @@ import type { Project } from "@/domain/entities";
 import type { Locale } from "@/i18n";
 const chinese: Record<string, Partial<Project>> = {
   "clinical-case-workspace": {
-    title: "临床笔记平台 · 0.6.1",
-    summary: "在同一个本机工作台中阅读 PDF 原件、核对五色荧光重点、按需使用 AI 解读并整理学习文稿。附当前 0.6.1 的实际界面与合成教学样例导览。",
-    problem: "怎样把临床学习笔记整理成可回看原文、保留人工核对与不确定性的学习记录？",
-    architecture: "授权教学 PDF → 本地 OCR 与来源定位 → 荧光和事实审核 → 按需模型分析 → 学习文稿 → 确认写入 Notion 或导出 Obsidian 资料夹。",
-    implementation: "源码与本机桌面版为 0.6.1，2026-11-23 集成。新增逐处荧光卡与独立病例总结，集成学习文稿、Notion 自选数据库和页面、OpenAI／DeepSeek／Google Gemini 简洁连接。公开 Demo 截图于 2026-11-27 在独立合成工作区生成。真实手写质量、真实模型概括、正式 Notion 账号读写与实体换机仍待验收；历史 GitHub 安装附件仍为 0.4.0。",
-    resourceLinks: [{ label: "GitHub UI Demo 源码（需仓库权限）", href: "https://github.com/CarryLewis/clinical-case-workspace/tree/codex/ui-showcase-20261127/public-demo" }],
-    workflow: ["导入获授权且无患者信息的教学 PDF", "运行本机 OCR 并对照原件校订", "分别核对荧光重点与病例事实", "按需调用模型并审阅分析候选", "编辑和保存学习文稿版本", "确认写入 Notion 或导出 Obsidian 资料夹"],
+    "title": "临床病例工作台 · 0.6.2",
+    "summary": "在本机阅读教学资料，记录原文旁注，按需分析，再整理成带引用的学习文稿。展示新版阅读、推理与文稿工作台，公开样例均为合成教学内容。",
+    "problem": "怎样把阅读材料和不断修正的个人判断整理成可回到证据的学习文稿，同时分清 AI 候选与已核对事实？",
+    "architecture": "本地资料准入 → 原件与识别文字 → 原文旁注 → 按需分析候选 → 推理与引用文稿 → 选择学习成果输出。",
+    "designPhilosophy": "原文、个人思考和 AI 候选分别保存；主动分析、保留修订，来源变化后重新核对相关理解。",
+    "implementation": "2026-12-05 已提交的 0.6.2 源码包含原文居中的工作台、独立批注、真实修订与引用插入。12 月 6 日本地开发增量加入 PDF／HTML 病例报告，浏览器下载与桌面打包仍待验收。隐私检查默认失败阻断，但完整中英文 Presidio 运行时与真实 NER／OCR 尚未完成验收。此前本机 0.6.2 安装早于这些最新改动。",
+    "resourceLinks": [
+      {
+            "label": "当前界面导览",
+            "href": "/projects/prototype/clinical-case-workspace/#interface"
+      },
+      {
+            "label": "架构与知识关联",
+            "href": "/projects/prototype/clinical-case-workspace/#architecture"
+      }
+    ],
+    "workflow": [
+        "准备获授权且无患者信息的教学资料，通过本地准入检查",
+        "阅读原件并核对识别文本",
+        "独立记录原文旁注，保留真实修订",
+        "按需分析并核对候选结果",
+        "整理病例推理和带引用的学习文稿",
+        "保存成果并选择输出方式"
+    ]
   },
 
   "ecg-simulator": {

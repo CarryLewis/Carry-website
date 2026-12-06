@@ -1,50 +1,63 @@
 {
-  "appVersion": "0.6.1",
-  "capturedAt": "2026-11-27T07:11:46.779Z",
-  "sourceCommit": "1e9432c3bd6644243be09080ed1820dd8e67b60d",
-  "source": "Fresh temporary workspace; three repository synthetic cases; no imported material, model credentials or Notion account.",
+  "appVersion": "0.6.2",
+  "capturedOn": "2026-12-05",
+  "publishedContentUpdatedOn": "2026-12-06",
+  "sourceCommit": "e3cd80d1d21c2ad822a99f08d59ee81194e8c560",
+  "source": "Isolated synthetic teaching workspaces. No private documents, credentials or connected accounts. Analysis responses simulated in interaction tests; no real model evaluation.",
   "captures": [
     {
-      "id": "cases",
-      "title": "合成病例库",
-      "route": "/cases",
-      "width": 1600,
-      "height": 1000
+      "id": "reading",
+      "title": "Read the source",
+      "asset": "assets/stitch-reading.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c8864867f57d39168779e2d0b9f778ebfecb2c3429ba988628f7579bd60e8a79",
+      "simulatedAnalysis": false
     },
     {
-      "id": "highlights",
-      "title": "逐处荧光标记与原件",
-      "route": "/cases/001",
-      "width": 1600,
-      "height": 1000
+      "id": "comment",
+      "title": "Source notes",
+      "asset": "assets/stitch-comment.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8f35193908189713c3e41923062dff7fe6fa8094fb798426e455c68b92219e63",
+      "simulatedAnalysis": false
     },
     {
-      "id": "summary",
-      "title": "独立病例总结",
-      "route": "/cases/001",
-      "width": 1600,
-      "height": 1000
+      "id": "analysis",
+      "title": "Analysis candidates",
+      "asset": "assets/stitch-analysis.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "ab8619fbde4dcf8f22012062c009a9dc8e7fbd74b1f0622f0564e834a3cb7216",
+      "simulatedAnalysis": true
     },
     {
-      "id": "editor",
-      "title": "学习文稿与知识对照",
-      "route": "/cases/001",
-      "width": 1600,
-      "height": 1000
+      "id": "reasoning",
+      "title": "Reasoning",
+      "asset": "assets/stitch-reasoning.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "d12a059aa8afc35e93b7c5365098529aacfd3e297bb6cadc84e3cee86ed3f668",
+      "simulatedAnalysis": true
     },
     {
-      "id": "models",
-      "title": "单密钥模型连接",
-      "route": "/settings#ai",
-      "width": 1600,
-      "height": 1000
+      "id": "report",
+      "title": "Learning draft",
+      "asset": "assets/stitch-report.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "c7e5394a5f9044d65e0598b7d89c3cc40299f4da825b583d12f804af95dd9ebe",
+      "simulatedAnalysis": true
     },
     {
-      "id": "notion",
-      "title": "Notion 自选数据库入口",
-      "route": "/settings#notion",
-      "width": 1600,
-      "height": 1000
+      "id": "library",
+      "title": "Case library",
+      "asset": "assets/stitch-library.png",
+      "width": 1440,
+      "height": 900,
+      "sha256": "8db6b29f88f10c7ac8afd7e55d10ca1911a9af960015d6dee64fe1b7305dad4d",
+      "simulatedAnalysis": false
     }
   ]
 }

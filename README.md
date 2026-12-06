@@ -149,4 +149,4 @@ Research Brief HTML is synced from CarryLewis/research_brief (`docs/RESEARCH_BRI
 
 ### Clinical Case Workspace project dossier
 
-`/clinical-case-workspace/` provides a public project introduction, synthetic prototype screenshots, an interactive evidence workflow, knowledge architecture and the implementation roadmap. It does not run OCR, a model, a Notion integration or accept documents. Project entries are bilingual; the standalone HTML explanation is in Chinese. See [scope, data provenance and verification](docs/CLINICAL_CASE_WORKSPACE.md).
+`/projects/prototype/clinical-case-workspace/` and its English counterpart provide the complete 0.6.2 development-source analysis, six current synthetic interface views, design decisions, evidence architecture and explicit validation limits. `/clinical-case-workspace/` also retains bilingual standalone introductions; legacy demo routes redirect to the full project page. The public presentation does not run OCR, models or Notion requests, and accepts no documents. See [scope, data provenance and verification](docs/CLINICAL_CASE_WORKSPACE.md).

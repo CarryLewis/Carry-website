@@ -71,9 +71,9 @@ export const featuredWork = [
     number: "02",
     label: "MEDICAL LEARNING",
     title: "把临床笔记，整理成有来源的学习记录。",
-    description: "从 PDF 原件与五色荧光重点出发，核对文字、整理理解，再保存学习文稿。当前 0.6.1 的界面可以在网站直接查看。",
-    availability: "本机平台 0.6.1 · 六个实际界面导览",
-    note: "公开展示仅使用虚构教学材料。",
+    description: "阅读原文，在段落旁记录想法，按需分析，再整理成带引用的学习文稿。查看 0.6.2 开发界面的设计与学习流程。",
+    availability: "开发源码 0.6.2 · 阅读、推理与文稿",
+    note: "公开展示仅用合成材料；AI 分析为交互测试模拟。",
     primaryLabel: "查看临床笔记平台",
   },
   {

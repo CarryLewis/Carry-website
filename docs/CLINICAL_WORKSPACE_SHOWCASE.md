@@ -1,5 +1,13 @@
 # Clinical Case Workspace · 0.6.1 showcase
 
+## Current presentation · 6 December 2026
+
+The current bilingual project analysis describes the 0.6.2 development workspace. Read, source notes, analysis candidates, reasoning, draft and library captures from 5 December replace the previous six-view tour. These are unchanged screenshots of synthetic teaching workspaces; model content in analysis, reasoning and report is explicitly simulated. Their hashes and source commit are recorded in the public capture manifest.
+
+The full introduction explains the design decisions, source/version relationships and local learning workflow. It distinguishes the committed 5 December implementation from the 6 December local report-export increment, the older desktop installation and the incomplete Presidio runtime. No production clinical accuracy, complete privacy verification, automatic two-way sync or new installer is implied.
+
+The homepage retains its single link to the complete localized project page. Legacy demo URLs continue to redirect there with query and fragment intact. The site's design, publishing settings and unrelated project updates remain unchanged. The material below documents the previous 0.6.1 showcase rather than current product claims.
+
 The existing project route and homepage entry now describe the 0.6.1 local medical learning workspace. This update preserves the deployed site's design and navigation; it does not include the separate content-first redesign.
 
 ## Published surfaces
